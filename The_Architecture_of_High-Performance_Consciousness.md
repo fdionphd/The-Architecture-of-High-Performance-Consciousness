@@ -1,5 +1,5 @@
 # The Architecture of High-Performance Consciousness
-**Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
+**Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
 ## The Quantum Mindfulness Psychodynamic Dimensions Framework
 
 - **White Paper | Industry Application Series**
@@ -313,5 +313,5 @@ The future belongs to those who master not just external strategy but internal a
 > Psychological states are not random weather events; they are architectural outcomes. By understanding the building blocks—the Psychodynamic Dimensions—leaders gain the blueprints necessary to construct organizations of enduring resilience and impact.
 
 ---
-**Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
-**Formal Citation:** F. Dion, Ph.D. (2024). *The Architecture of High-Performance Consciousness*. TUOS Press. DOI: [10.5281/zenodo.18398386](https://doi.org/10.5281/zenodo.18398386)
+**Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
+**Formal Citation:** Dion Fryson, Ph.D. (2024). *The Architecture of High-Performance Consciousness*. TUOS Press. DOI: [10.5281/zenodo.18398386](https://doi.org/10.5281/zenodo.18398386)
